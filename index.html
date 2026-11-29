@@ -67,6 +67,8 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 .summary{background:var(--panel);border:1px solid var(--line);border-inline-start:5px solid var(--accent);border-radius:18px;padding:28px 30px;box-shadow:var(--shadow)}
 .summary-body{display:flex;flex-direction:column;gap:16px}
 .summary h2{font-size:22px}
+.summary-foot{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.summary-foot .photo{width:96px;height:96px}
 .summary-head{display:flex;align-items:center;gap:18px}
 .summary-head .photo{width:96px;height:96px}
 .summary-head-text{display:flex;flex-direction:column;gap:8px;min-width:0}
@@ -90,7 +92,7 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
   main{padding:24px 16px 64px;gap:40px}
   .summary{padding:22px 20px}
   .summary-head{gap:14px}
-  .summary-head .photo{width:72px;height:72px}
+  .summary-foot .photo{width:72px;height:72px}
   .cta{padding:24px 20px}
   h2{font-size:23px}
   .box-lede{font-size:19px}
@@ -106,9 +108,7 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
   <aside class="summary" aria-label="בקצרה">
     <div class="summary-body">
     <div class="summary-head">
-      <div class="photo"><img src="gad.jpg" alt="גדי ספרוקט" width="96" height="96"></div>
       <div class="summary-head-text">
-        <h2>שיחה של 30 עד 45 דקות איתי, גדי ספרוקט</h2>
         <p class="box-lede">אם אתה בגיל 30 עד 40, בונה קריירה, משפחה וזוגיות וחווה את העומסים של התקופה המורכבת הזאת - אני מעוניין לדבר איתך ולשמוע על החוויה שלך.</p>
       </div>
     </div>
@@ -117,7 +117,10 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
       <li><b>את מי מראיינים:</b> גברים בני 30 עד 40 בישראל, שמנווטים בין האתגרים השונים של זוגיות, קריירה, משפחה ומילואים.</li>
       <li><b>מה תקבל מהשיחה:</b> הזדמנות לעצור ולחשוב איך אתה מנהל את כל מה שלקחת על עצמך, במרחב לא שיפוטי ודיסקרטי, ולהיות חלק מבניית תכנית שתתאים באמת לגברים כמוך. בסוף השיחה אפשר גם לשאול אותי כל שאלה.</li>
     </ul>
-    <a class="btn" href="https://gadsprukt.as.me/research" target="_blank" rel="noopener">לקביעת שיחה</a>
+    <div class="summary-foot">
+      <a class="btn" href="https://gadsprukt.as.me/research" target="_blank" rel="noopener">לקביעת שיחה</a>
+      <div class="photo"><img src="gad.jpg" alt="גדי ספרוקט" width="96" height="96"></div>
+    </div>
   </div>
   </aside>
 
