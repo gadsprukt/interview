@@ -3,173 +3,193 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FCECDD">
-<title>שוב אותה מריבה. שוב על אותו נושא. איך יוצאים מזה? | גדי ספרוקט</title>
-<meta name="description" content="אימון אישי וזוגי בשיטת Six Steps to Freedom לשחרור מקונפליקטים במערכות יחסים. להבין למה הריבים חוזרים, ולקבל כלי לרגע עצמו.">
+<meta name="theme-color" content="#E9A23B">
+<title>גדי ספרוקט | נוכחות ובחירה לגברים תחת עומס</title>
+<meta name="description" content="אני עוזר לגברים שבונים קריירה ומשפחה לעבור מחיים על אוטומט לנוכחות ובחירה חופשית, גם כשהלחץ עולה. ליווי אישי ותוכנית קבוצתית בשיטת ששת השלבים.">
 <link rel="icon" type="image/png" href="favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
-<meta property="og:title" content="שוב אותה מריבה. שוב על אותו נושא. איך יוצאים מזה?">
-<meta property="og:description" content="אימון אישי וזוגי בשיטת Six Steps to Freedom לשחרור מקונפליקטים במערכות יחסים.">
+<meta property="og:title" content="לעמוד בעומס, ולהישאר מי שאתה">
+<meta property="og:description" content="ליווי לגברים שבונים קריירה ומשפחה: מאוטומט לנוכחות ובחירה חופשית.">
 <meta property="og:url" content="https://gadsprukt.com/">
 <meta property="og:image" content="https://gadsprukt.com/og-home.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<style>
+.hero-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.moments{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.moment{background:var(--panel);border:0;border-inline-start:4px solid var(--brass);border-radius:0;padding:18px 20px;font-size:19px;line-height:1.45;font-weight:500}
+.moment span{display:block;margin-top:8px;font-size:16px;font-weight:400;color:var(--muted);line-height:1.6}
+.turn{font-family:var(--display);font-size:25px;font-weight:400;line-height:1.4}
+.shift{display:flex;flex-direction:column;gap:10px}
+.shift-row{display:grid;grid-template-columns:1fr 32px 1fr;align-items:center;gap:8px}
+.shift-row div{border-radius:4px;padding:12px 16px;font-size:17px;line-height:1.5}
+.shift-row .from{background:var(--paper);border:1px solid var(--line);color:var(--muted)}
+.shift-row .to{background:var(--panel-2);border:1px solid var(--line);font-weight:500;color:var(--ink)}
+.shift-row .arrow{text-align:center;color:var(--brass);font-weight:500;font-size:20px;padding:0}
+.shift-head{display:grid;grid-template-columns:1fr 32px 1fr;gap:8px;font-size:14px;font-weight:500;color:var(--brass-ink)}
+.guide{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.guide-body{flex:1;min-width:240px;display:flex;flex-direction:column;gap:10px}
+.offers{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+.offers .card{height:100%}
+.offers .card .btn{margin-top:auto}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:500;font-size:18px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"+";display:inline-block;width:22px;color:var(--brass);font-weight:500}
+.faq details[open] summary::before{content:"–"}
+.faq details p{margin-top:8px;padding-inline-start:22px;font-size:17px;line-height:1.7}
+.creds{display:flex;flex-wrap:wrap;gap:8px}
+.creds span{font-size:15px;color:var(--muted);border-inline-start:2px solid var(--brass);padding:0 10px}
+@media (max-width:620px){.moments,.offers{grid-template-columns:1fr}}
+@media (max-width:480px){.shift-row,.shift-head{grid-template-columns:1fr 24px 1fr}.shift-row div{padding:10px 12px;font-size:15px}.turn{font-size:20px}}
+</style>
 </head>
 <body>
+<div class="band">
 <header class="top">
   <a class="brand" href="index.html">גדי ספרוקט</a>
   <nav class="nav" aria-label="ניווט">
-    <a href="#method">השיטה</a>
+    <a href="#about">מי אני</a>
     <a href="#work">איך עובדים איתי</a>
-    <a href="lecture.html">הרצאה חינם</a>
+    <a href="#method">השיטה</a>
   </nav>
 </header>
+<div class="band-inner">
+    <h1 class="hero">לעמוד בעומס, ולהישאר מי שאתה <span class="hero-sub">אני עוזר לגברים שבונים קריירה ומשפחה לעבור מחיים על אוטומט לנוכחות ובחירה חופשית, גם כשהלחץ עולה.</span></h1>
+    <div class="hero-row">
+      <a class="btn" href="#book">לקביעת פגישת היכרות</a>
+      <a class="btn ghost" href="#guide">למדריך החינמי</a>
+    </div>
+</div>
+</div>
+<figure class="photo-band"><img src="images/car.jpg" width="1170" height="780" alt="גבר ברכב בלילה, אורות מטושטשים"></figure>
 
 <main>
-  <section>
-    <h1 class="hero">שוב אותה מריבה. שוב על אותו נושא. איך יוצאים מזה? <span class="hero-sub">אימון אישי וזוגי בשיטת <b dir="ltr">Six Steps to Freedom</b> לשחרור מקונפליקטים במערכות יחסים</span></h1>
-  </section>
 
-  <aside class="card main" aria-label="בקצרה">
-    <p class="lede">פעם זה הכלים בכיור, פעם זה איחור, פעם זו מילה אחת בטון הלא נכון. הנושא אולי משתנה, אבל התחושה תמיד אותה תחושה, והריב נגמר באותו מקום.</p>
-    <p>אם אתם בזוגיות ורוצים:</p>
-    <ul class="ticks">
-      <li><b>פחות קונפליקטים</b> - פחות פיצוצים, פחות שתיקות, פחות ימים שמתבזבזים על אותו ויכוח.</li>
-      <li><b>להבין למה זה חוזר</b> - מה באמת מופעל בכם, מתחת לנושא שעליו אתם רבים.</li>
-      <li><b>כלי למודעות לרגע עצמו</b> - משהו שאפשר לעשות כשזה קורה, ולא רק לנתח אחר כך.</li>
-    </ul>
-    <div class="row">
-      <a class="btn" href="https://gadsprukt.as.me/?appointmentType=101074845" target="_blank" rel="noopener">לקביעת פגישת התאמה</a>
-      <div class="photo"><img src="gad.jpg" alt="גדי ספרוקט" width="96" height="96"></div>
+
+  <section>
+    <h2>אולי אתה מכיר את זה</h2>
+    <div class="moments">
+      <p class="moment">העומס לא נגמר. <span>עבודה, בית, ילדים, ועכשיו גם מילואים. אין רגע שבו אפשר להניח את זה.</span></p>
+      <p class="moment">אתה מאבד את עצמך בתוך זה. <span>ממלא תפקידים מהבוקר עד הלילה, ואת עצמך פוגש רק במקרה.</span></p>
+      <p class="moment">משהו מהחשק נעלם. <span>דברים שפעם שימחו אותך נהיים עוד משימה ברשימה.</span></p>
+      <p class="moment">מרגיש רחוק ממנה. <span>אתם מנהלים יחד את החיים, ומדברים באמת פחות ופחות.</span></p>
+      <p class="moment">אתה יודע שמשהו צריך להשתנות. <span>ועדיין לא עשית עם זה כלום.</span></p>
+      <p class="moment">וזה מצטבר. <span>בשקט, עד שזה יוצא במקום הלא נכון, על מי שהכי פחות מגיע לו.</span></p>
     </div>
-  </aside>
-
-  <section>
-    <h2>למה הדפוסים חוזרים</h2>
-    <p>רוב הריבים בזוגיות הם בכלל לא על מה שנראה לעין. משהו קטן קורה, ותוך שנייה התגובה גדולה הרבה יותר ממה שהמצב מצדיק. ואחר כך, כשנרגעים, יודעים בדיוק מה היה צריך לעשות, ובפעם הבאה עושים שוב את ההפך.</p>
-    <p class="quote">אנחנו אף פעם לא כועסים מהסיבה שאנחנו חושבים עליה.</p>
-    <p>מה שקורה בפועל: הסיטואציה הנוכחית נוגעת במשהו ישן. באמונה על עצמנו שנוצרה הרבה לפני הזוגיות הזאת, למשל "אני לא חשוב", "לא רואים אותי", "אני לא מספיק". כשהאמונה הזאת מופעלת, אנחנו כבר לא מגיבים לבן או לבת הזוג, אלא אליה.</p>
-    <p>וזה גם החדשות הטובות: אם התגובה מגיעה מבפנים, יש לכם גישה אליה. לא צריך לחכות שהצד השני ישתנה.</p>
+    <figure class="photo-wide"><img src="images/table.jpg" width="687" height="1031" loading="lazy" style="object-position:50% 52%" alt="גבר במעיל שחור יושב ליד שולחן ומביט"></figure>
+    <p class="turn">זה נראה כמו הרבה בעיות שונות. בדרך כלל יש להן שורש אחד.</p>
+    <p>מתחת לעומס פועלות תגובות שנלמדו מזמן. הן קורות לבד, ברגע שהלחץ עולה. לכן להבין את זה לא מספיק. צריך לדעת מה לעשות ברגע עצמו.</p>
   </section>
 
   <section>
-    <h2 id="method">ששת השלבים <span dir="ltr">Six Steps to Freedom</span></h2>
-    <p>התהליך לוקח את הרגע שבו אתם מרגישים פגועים, כועסים או נסגרים, ומשתמש בו כדי להגיע לשורש. בהתחלה עוברים אותו לאט, עם ליווי. עם הזמן הוא נעשה מהיר יותר, ואפשר לעשות גרסה קצרה שלו גם באמצע ויכוח.</p>
-    <ol class="steps">
-      <li><h3>עוצרים ומודים: אני נסער/ת</h3><p>במקום להדחיק או להתפוצץ, מכירים בזה שמשהו הופעל. אין "סתם עצבים קטנים". כל אי־נוחות היא סימן שיש כאן משהו לראות.</p></li>
-      <li><h3>זה קשור אלי</h3><p>הצעד המכריע. לא כאשמה, אלא כבעלות: הטריגר הגיע מבחוץ, אבל התגובה שלי. ואם היא שלי, אני יכול/ה גם לשנות אותה. אני לא קורבן של מה שבן או בת הזוג עשו.</p></li>
-      <li><h3>מרגישים את מה שיש</h3><p>מזהים את הרגש החזק ביותר ונותנים לו מקום, בלי להצדיק ובלי להאשים. עלבון, פחד, בדידות, תסכול. אי אפשר לשנות משהו שלא מכירים בו.</p></li>
-      <li><h3>זוכרים מתי זה התחיל</h3><p>התחושה הזאת לא חדשה. שואלים: מתי הרגשתי ככה לראשונה? בדרך כלל עולה זיכרון מוקדם, לפעמים קטן מאוד. המצב של היום רק הזכיר אותו.</p></li>
-      <li><h3>מזהים את השיפוט על עצמנו</h3><p>מה החלטתי אז על עצמי? "אני לא מספיק", "אני לבד", "אני לא שייך". זו האמונה שמנהלת את התגובות שלכם מאז, ושעכשיו מנהלת את הריב.</p></li>
-      <li><h3>בוחרים לשחרר במודע את האמונה</h3><p>זה לא מי שאני. וכשהאמונה מאבדת את האחיזה, הרגש נרגע והמצב נראה פתאום אחרת.</p></li>
-    </ol>
-  </section>
-
-  <section>
-    <h2>מאיפה השיטה מגיעה</h2>
-    <p>את תהליך <span dir="ltr">Six Steps to Freedom</span> פיתח דידריק וולסק, המייסד של Choose Again. הארגון התחיל בוונקובר שבקנדה, ובהמשך הקים מרכז ריטריטים על שפת אגם ארנל בקוסטה ריקה. לאורך השנים עברו את התהליך אלפי אנשים מכל העולם, בריטריטים, בקבוצות ובפגישות אישיות.</p>
-    <p>השיטה לא נולדה בתיאוריה, אלא מעבודה עם אנשים, שוב ושוב. היא פשוטה, אפשר ללמוד אותה, ואחרי שמבינים אותה אפשר להשתמש בה גם לבד.</p>
-    <p>למדתי את השיטה מדידריק, ואני מנחה בה כבר שנים. היום אני מביא אותה גם לישראל.</p>
-    <p>לאתר של Choose Again: <a href="https://www.choose-again.com" target="_blank" rel="noopener" dir="ltr">choose-again.com</a></p>
-  </section>
-
-  <section>
-    <h2>מה זה נותן בזוגיות</h2>
-    <p><b>פחות הסלמה.</b> כשמזהים שהתגובה שלכם מגיעה ממקום ישן, היא מפסיקה לנהל את השיחה. הוויכוח לא חייב להגיע לאותו מקום.</p>
-    <p><b>פחות האשמה.</b> במקום "תראה מה עשית לי", מגיעים ל"תראה מה זה הפעיל בי". זה משנה את כל האווירה, גם אם רק אחד מכם עושה את זה.</p>
-    <p><b>יותר קרבה.</b> כשמבינים מה באמת כואב, אפשר לדבר עליו. וזה בדרך כלל הרבה יותר קרוב ונוגע מהריב על הכלים.</p>
-  </section>
-
-  <section>
-    <h2>למה אני מלמד את זה</h2>
-    <p>במשך שנים הייתי בזוגיות עם רגל אחת בפנים ורגל אחת בחוץ. הבטחתי יותר ממה שיכולתי לתת בכנות, וחזרנו שוב ושוב לאותם ריבים, על נושאים שונים. רק כשהתחלתי להסתכל על מה שמופעל בי, ולא על מה שהצד השני עושה, הבנתי שהריבים האלה בכלל לא היו על מה שחשבתי. והגעתי סוף סוף לאמירת האמת, שקודם לא הצלחתי להגיד.</p>
-    <p>במשך שמונה שנים עבדתי במרכז של Choose Again בקוסטה ריקה כמנחה בכיר, וגם ניהלתי אותו. הובלתי סדנאות בארה״ב, בקנדה ובאירופה, וליוויתי מאות אנשים בתהליך הזה, בפגישות אישיות, בקבוצות ובריטריטים. הרבה מהם הגיעו בגלל זוגיות. מה שראיתי שוב ושוב: ברגע שאדם מזהה את האמונה שמתחת לריב, משהו משתחרר, גם בו וגם ביחסים.</p>
-    <p>היום אני מנחה מעגל שבועי ועובד עם לקוחות מחו״ל, ועכשיו מביא את השיטה גם לישראל.</p>
-    <p>יש לי תואר ראשון בפילוסופיה ותואר שני בעיצוב. אני לא מטפל ולא פסיכולוג, אלא מנחה ומלמד. אם יש בזוגיות אלימות או משבר חריף, המקום הנכון הוא טיפול מקצועי, ואשמח לעזור לכוון.</p>
-  </section>
-
-  <section>
-    <h2>למי זה מתאים</h2>
-    <div class="fit">
-      <div>
-        <h3>מתאים אם</h3>
-        <ul>
-          <li>אתם בזוגיות ורוצים להישאר בה, ולהרגיש בה טוב יותר</li>
-          <li>יש ריב או דפוס שחוזר ואתם רוצים להבין אותו</li>
-          <li>אתם מוכנים להסתכל גם על הצד שלכם</li>
-          <li>זה עובד גם אם רק אחד מכם מגיע</li>
-        </ul>
+    <h2>מה משתנה</h2>
+    <div class="split">
+      <figure class="photo-full"><img src="images/baby.jpg" width="687" height="1031" loading="lazy" alt="גבר יושב ומחזיק תינוק"></figure>
+      <div class="shift" role="table" aria-label="לפני ואחרי">
+        <div class="shift-head" role="row"><span role="columnheader">היום</span><span></span><span role="columnheader">אחרי</span></div>
+        <div class="shift-row" role="row"><div class="from" role="cell">התגובה קורית לפני שאתה מספיק לחשוב</div><div class="arrow" aria-hidden="true">←</div><div class="to" role="cell">אתה תופס את הרגע, ובוחר</div></div>
+        <div class="shift-row" role="row"><div class="from" role="cell">מבין את הדפוס, וחוזר עליו</div><div class="arrow" aria-hidden="true">←</div><div class="to" role="cell">יודע מה מפעיל אותו, ומשתחרר ממנו</div></div>
+        <div class="shift-row" role="row"><div class="from" role="cell">בבית אתה בחצי כוח, הראש עוד בעבודה</div><div class="arrow" aria-hidden="true">←</div><div class="to" role="cell">נוכח עם מי שחשוב לך</div></div>
+        <div class="shift-row" role="row"><div class="from" role="cell">מחזיק הכול לבד</div><div class="arrow" aria-hidden="true">←</div><div class="to" role="cell">יציב, ויודע גם להישען</div></div>
       </div>
-      <div>
-        <h3>פחות מתאים אם</h3>
-        <ul>
-          <li>אתם מחפשים מישהו שיכריע מי צודק</li>
-          <li>יש בזוגיות אלימות או סכנה</li>
-          <li>אתם מחפשים טיפול פסיכולוגי</li>
-        </ul>
-      </div>
+    </div>
+    <p>העומס לא תמיד בידיים שלך. איך אתה נמצא בתוכו, בזה אפשר לעבוד.</p>
+  </section>
+
+
+  <section id="about">
+    <h2>מי אני</h2>
+    <div class="row" style="justify-content:flex-start">
+      <div class="photo lg"><img src="gad.jpg" alt="גדי ספרוקט" width="120" height="120"></div>
+      <p class="lede" style="flex:1;min-width:220px">אני גדי ספרוקט. אני מלמד גברים לעצור ברגע שבו הם מאבדים את עצמם, ולבחור.</p>
+    </div>
+    <p>בגיל 32 חייתי בלונדון. היה לי תואר שני בעיצוב, עסק שעבד וחיים במרכז העיר. מבחוץ זה נראה מצוין. בפנים הייתי אומלל, ולא ידעתי למה. בזוגיות הייתי עם רגל אחת בפנים ורגל אחת בחוץ, וחזרתי שוב ושוב לאותן מריבות. זה נגמר בגירושים.</p>
+    <p>לקח לי שנים להבין כמה מהתגובות שלי קרו על אוטומט. את רוב השנים האלה עשיתי בקוסטה ריקה: 13 שנה, קודם בקהילה ואחר כך שמונה שנים במרכז של Choose Again, כמנחה בכיר וגם כמנהל המרכז. ליוויתי מאות אנשים בפגישות אישיות, בקבוצות ובסדנאות בארה״ב, בקנדה ובאירופה.</p>
+    <p>לפני פחות משנה חזרתי לארץ, ומאז אני עובד כאן עם גברים בשלב הזה של החיים.</p>
+    <h3>איך אני עובד</h3>
+    <p>אני מביא לעבודה למעלה מ-25 שנה של תרגול וחקירה עצמית. אני משלב מדיטציה, כדי ללמוד לעצור ולהתבונן לפני שמגיבים, עבודה עם ערכים, כדי לבחור לפי מה שחשוב לך באמת, וכלים מעשיים לרגע עצמו.</p>
+    <p>הכלי המרכזי הוא <a href="#method" dir="ltr">Six Steps to Freedom™</a>, שיטה שמאפשרת להגיע מהרגע שבו אתה מופעל אל השורש שלו, ולבחור אחרת. הכול נלמד ומתורגל על מה שקורה אצלך עכשיו, בבית ובעבודה.</p>
+    <p>אני לא פסיכולוג ולא מטפל. אני מנחה ומלמד. מה שיש לי להציע הוא לא המשבר שעברתי, אלא מה שלמדתי ממנו.</p>
+    <div class="creds">
+      <span>13 שנה בקוסטה ריקה</span>
+      <span>8 שנים מנחה בכיר ב-Choose Again</span>
+      <span>מאות אנשים בליווי</span>
+      <span>תואר ראשון בפילוסופיה, אוניברסיטת תל אביב</span>
+      <span>תואר שני בעיצוב</span>
     </div>
   </section>
 
   <section id="work">
-    <h2>איך אפשר לעבוד איתי</h2>
-
-    <article class="card main">
-      <span class="tag">התכנית המרכזית</span>
-      <h2>שישה מפגשים אישיים</h2>
-      <p>תהליך אישי, או זוגי, שבו לומדים את השיטה ומיישמים אותה על מה שקורה אצלכם עכשיו: ריב מסוים, דפוס שחוזר, תחושה שלא עוזבת.</p>
-      <ul class="ticks">
-        <li>שישה מפגשים אישיים של 45 דקות</li>
-        <li>חומרי לימוד ותרגול לעבודה בין המפגשים</li>
-        <li>ליווי אישי שלי בוואטסאפ לאורך כל התהליך</li>
-      </ul>
-      <p class="price">₪2,100 לכל התכנית <span class="small muted">(₪350 למפגש)</span></p>
-      <div class="row">
-        <a class="btn" href="https://gadsprukt.as.me/?appointmentType=101074845" target="_blank" rel="noopener">לקביעת פגישת התאמה</a>
-      </div>
-      <p class="small muted">פגישת ההתאמה היא שיחה קצרה וחינמית, כדי לראות יחד אם התכנית מתאימה לכם.</p>
-    </article>
-
-    <article class="card">
-      <span class="tag">חינם</span>
-      <h2>הרצאה מקוונת: למה אנחנו רבים שוב ושוב על אותו דבר</h2>
-      <dl class="facts">
-        <dt>מתי</dt><dd>יום חמישי, 7 בינואר 2027, 20:30</dd>
-        <dt>איפה</dt><dd>בזום</dd>
-        <dt>כמה זמן</dt><dd>שעה</dd>
-      </dl>
-      <a class="btn ghost" href="lecture.html">לפרטים ולהרשמה</a>
-    </article>
-
-    <article class="card">
-      <span class="tag">באנגלית</span>
-      <h2>מעגל שבועי במוצאי שבת</h2>
-      <p>מעגל תרגול שבועי בזום, באנגלית, עם משתתפים מכל העולם. מתרגלים יחד את השיטה על מה שעולה בשבוע.</p>
-      <p>ההרשמה היא דרך האתר של Choose Again. כדי להצטרף צריך קודם לעבור את <span dir="ltr">Course A</span>, קורס המבוא שלהם.</p>
-      <a class="btn ghost" href="https://chooseagainonlinecounselling.as.me/?appointmentType=13750903" target="_blank" rel="noopener">להרשמה למעגל</a>
-    </article>
+    <h2>איך עובדים איתי</h2>
+    <div class="offers">
+      <article class="card main">
+        <span class="tag">מתחילים ב-7 בפברואר</span>
+        <h2>מאוטומט לבחירה</h2>
+        <p>תוכנית של שישה שבועות בקבוצה קטנה של 4 עד 6 גברים. בוחרים מצב אחד שחוזר אצלך, ולומדים להגיב בו אחרת.</p>
+        <ul class="ticks">
+          <li>מפגש קבוצתי בזום פעם בשבוע</li>
+          <li>שני מפגשים אישיים איתי</li>
+          <li>תרגול קצר בין המפגשים, בבית ובעבודה</li>
+          <li>גברים בשלב דומה בחיים, שמחזיקים אותך מחויב</li>
+        </ul>
+        <a class="btn" href="#book">לפגישת היכרות</a>
+      </article>
+      <article class="card">
+        <span class="tag">אחד על אחד</span>
+        <h2>ליווי אישי</h2>
+        <p>שישה מפגשים אישיים, שבהם לומדים את השיטה על מה שקורה אצלך עכשיו: בזוגיות, בבית או בעבודה.</p>
+        <ul class="ticks">
+          <li>שישה מפגשים של 45 דקות</li>
+          <li>חומרים לתרגול בין המפגשים</li>
+          <li>זמינות שלי בוואטסאפ לאורך התהליך</li>
+        </ul>
+        <a class="btn ghost" href="#book">לפגישת היכרות</a>
+      </article>
+    </div>
+    <p class="small muted">לא בטוח מה מתאים לך? בשביל זה יש פגישת היכרות.</p>
   </section>
 
-  <p class="notice">מחקר: אני מראיין גברים בני 30 עד 40 על איך הם מחזיקים קריירה, זוגיות, משפחה ומילואים. <a href="interview.html">לפרטים ולקביעת ראיון</a></p>
+  <section>
+    <h2 id="method">הכלי המרכזי: <span dir="ltr">Six Steps to Freedom™</span></h2>
+    <p>שיטה מסודרת שמובילה מהרגע שבו אתה מופעל אל מה שעומד מתחתיו, ומשם לבחירה חדשה. במדריך החינמי תמצא את כל השלבים, עם הסבר ודוגמה.</p>
+    <p class="small muted">את <span dir="ltr">Six Steps to Freedom™</span> (ששת השלבים לחופש) פיתח דידריק וולסק, מייסד <a href="https://www.choose-again.com" target="_blank" rel="noopener" dir="ltr">Choose Again</a>. למדתי את השיטה ממנו ואני מלמד אותה כבר שנים.</p>
+  </section>
+
+  <aside class="card soft guide" id="guide" aria-label="המדריך החינמי">
+    <div class="guide-body">
+      <span class="tag">חינם</span>
+      <h2>המדריך לתרגול ששת השלבים</h2>
+      <p>מדריך קצר בעברית: מה באמת מפעיל אותנו, ששת השלבים אחד אחרי השני, ודוגמה מהחיים. אפשר להתחיל לתרגל כבר הערב.</p>
+      <a class="btn" href="https://wa.me/972504561884?text=%D7%94%D7%99%D7%99%20%D7%92%D7%93%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%9C%D7%AA%D7%A8%D7%92%D7%95%D7%9C%20%D7%A9%D7%A9%D7%AA%20%D7%94%D7%A9%D7%9C%D7%91%D7%99%D7%9D" target="_blank" rel="noopener">לקבלת המדריך בוואטסאפ</a>
+    </div>
+  </aside>
+
+  <section class="faq">
+    <h2>שאלות שגברים שואלים אותי</h2>
+    <details><summary>זה טיפול?</summary><p>לא. זה אימון בכלי מעשי, עם תרגול. זה לא בא במקום טיפול, ואפשר לשלב את זה עם טיפול. אם אתה במשבר חריף, המקום הנכון הוא איש מקצוע, ואשמח לעזור לכוון.</p></details>
+    <details><summary>זה לא מספיק חמור אצלי.</summary><p>לא צריך שמשהו יישבר כדי שזה יהיה מוצדק. רוב הגברים שאני עובד איתם מתפקדים מצוין. הם פשוט רוצים להיות גם נוכחים.</p></details>
+    <details><summary>זו תקופה. זה יעבור.</summary><p>רוב מה שאתה מרגיש עכשיו באמת יעבור. חלק לא. כדאי לשאול את עצמך מה מזה יישאר גם כשהתקופה תיגמר.</p></details>
+    <details><summary>קבוצת גברים זה לא בשבילי.</summary><p>זה לא מעגל שיתוף. זה אימון בכלי, עם מבנה ברור ומפגשים אישיים. ואם קבוצה לא מתאימה לך, יש ליווי אישי.</p></details>
+    <details><summary>אין לי זמן.</summary><p>מפגש אחד בשבוע, וכמה דקות תרגול ביום. התרגול קורה בתוך החיים שכבר יש לך.</p></details>
+  </section>
 
   <section class="cta" id="book">
     <div class="photo lg"><img src="gad.jpg" alt="גדי ספרוקט" width="120" height="120"></div>
     <div class="cta-body">
-      <h2>פגישת התאמה</h2>
-      <p>שיחה קצרה וחינמית בווידאו. נדבר על מה שקורה אצלכם, אסביר איך התהליך עובד, ונראה יחד אם זה מתאים. בלי התחייבות.</p>
-      <a class="btn" href="https://gadsprukt.as.me/?appointmentType=101074845" target="_blank" rel="noopener">לקביעת פגישת התאמה</a>
+      <h2>פגישת היכרות</h2>
+      <p>שיחת וידאו קצרה, בלי תשלום ובלי התחייבות. תספר לי מה קורה אצלך, אסביר איך אני עובד, ונבדוק יחד אם ומה מתאים לך.</p>
+      <a class="btn" href="https://gadsprukt.as.me/?appointmentType=101074845" target="_blank" rel="noopener">לקביעת פגישת היכרות</a>
       <p class="small muted">יש שאלה לפני כן? אפשר לכתוב לי בוואטסאפ: <a href="https://wa.me/972504561884" dir="ltr">050-456-1884</a></p>
     </div>
   </section>
+
+  <p class="notice">אני ממשיך לשוחח עם גברים על העומס בתקופה הזאת. <a href="interview.html">רוצה להשתתף בשיחת מחקר?</a></p>
+
 </main>
 
 <footer>
+  <span class="small">צילומים: Unsplash</span>
   <span>גדי ספרוקט · <a href="mailto:gad@gadsprukt.com">gad@gadsprukt.com</a> · <a href="https://wa.me/972504561884" dir="ltr">050-456-1884</a></span>
 </footer>
 </body>
